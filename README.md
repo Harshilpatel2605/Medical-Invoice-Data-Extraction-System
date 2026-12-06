@@ -1,4 +1,4 @@
-# Medical Bills Digitization
+# Medical Invoice Data Extraction System
 
 > **An AI-powered auditor that instantly converts unstructured scanned documents into verified, structured data while simultaneously screening for potential fraud.**
 
